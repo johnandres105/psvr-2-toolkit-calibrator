@@ -1,0 +1,14 @@
+# Build output
+/calibrator/bin/
+/calibrator/obj/
+/driver/out/
+.vs/
+*.user
+
+# Personal calibration files and logs
+PSVR2GazeCalibration*.json
+PSVR2GazeInput.json
+correction.txt
+watch.log
+/calibrator/*.csv
+/calibrator/*.svg

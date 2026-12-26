@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- Valve's openvr_api.cs is not nullable-annotated, so nullable checks are switched on per file instead. -->
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>TargetCalibrator</RootNamespace>
+    <AssemblyName>TargetCalibrator</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Direct3D 11 access for the animation overlay (GpuUploader.cs). -->
+    <PackageReference Include="Vortice.Direct3D11" Version="3.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- openvr_api.dll must sit next to the built program. -->
+    <None Include="openvr_api.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
